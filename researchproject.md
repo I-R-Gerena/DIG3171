@@ -15,9 +15,3 @@ https://twinery.org/2/#/stories/858fab1a-7b33-4e51-ab6f-9cccceb581f5/play
 # Works Cited
 
 Works Cited is in the "Sources" section of the game. 
-
-<style>
-  .works-cited {
-    margin-left: 2em;
-    text-indent: -2em;
-    line-height: 1.5;
