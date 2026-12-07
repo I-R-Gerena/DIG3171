@@ -5,18 +5,16 @@ title: Research Project
 
 # My Final Research Project  
 
-This is a big project, and you definitely want a place to show it off! Here's a suggested layout for that (but feel free to display your work however you prefer).
-You can link to your project here, or embed it.
-If it is easier to embed your project in an HTML file, just change the .md on this one to .html, and write in HTML! (Be sure to update the links to this page to reflect the new name though!)
+A Nice Study Guide for Niche Things. The purpose of this is to show how contrasting ethics can coexist with each other. Specifically, sports and literature. Some people don't see eye to eye when it comes to the two having similarities, so I made this little study-guide-like game, with excerpts from a humanities essay I completed over the summer!
 
 # Abstract
 
-Here is my abstract. 
+https://twinery.org/2/#/stories/858fab1a-7b33-4e51-ab6f-9cccceb581f5/play
 
 
 # Works Cited
 
-(add HTML code to do the hanging indentation, as seen below)
+Works Cited is in the "Sources" section of the game. 
 
 <style>
   .works-cited {
