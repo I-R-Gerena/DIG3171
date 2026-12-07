@@ -21,13 +21,3 @@ Works Cited is in the "Sources" section of the game.
     margin-left: 2em;
     text-indent: -2em;
     line-height: 1.5;
-  }
-</style>
-
-<p class="works-cited">
-  Lastname, Firstname. <em>Book Title</em>. Press, 2025.
-</p>
-
-<p class="works-cited">
-  Doe, Jane. "Journal Article.” <em>Journal Name</em>, vol. 15, no. 2, 2025, pp. 45–67.
-</p>
