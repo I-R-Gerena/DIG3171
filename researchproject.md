@@ -9,8 +9,7 @@ A Nice Study Guide for Niche Things. The purpose of this is to show how contrast
 
 # Abstract
 
-https://twinery.org/2/#/stories/858fab1a-7b33-4e51-ab6f-9cccceb581f5/play
-
+file:///C:/Users/geren/Downloads/A%20Nice%20Study%20Guide%20for%20Niche%20Things.html
 
 # Works Cited
 
